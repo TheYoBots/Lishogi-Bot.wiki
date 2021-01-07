@@ -1,1 +1,1 @@
-Welcome to the Lishogi-Bot wiki!
+Welcome to the Lishogi Bot wiki!
