@@ -46,4 +46,11 @@ pip install -r requirements.txt
 - これを `.yml`に` token`フィールドとして保存します。
 - 注：Lishogiはこのトークンを再度表示しません。
 
+## セットアップエンジン
+- エンジンを `engine.dir`ディレクトリに配置します
+- `.yml`ファイルで、` engine.name`フィールドとしてバイナリ名を入力します。
+- このプロセスを使用して、任意のエンジンをボットに追加できます。
 
+## Lishogiをボットアカウントにアップグレード
+- **警告**これは元に戻せません。 [ボットアカウントへのアップグレード](https://lichess.org/api#operation/botAccountUpgrade) についてもっと読む
+- 実行 `python lichess-bot.py -u`
