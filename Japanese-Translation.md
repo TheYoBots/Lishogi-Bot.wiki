@@ -32,5 +32,18 @@ pip install -r requirements.txt
 
 `virtualenv .venv -p python` （これが失敗した場合は、おそらくPython3をPATHに追加する必要があります）
 
-`./.venv/Scripts/activate` (`.\.venv\Scripts\activate`は管理者モードのcmdで機能するはずです）（これはWindowsでは機能しない可能性があります。この場合、最初に “Set-ExecutionPolicy RemoteSigned” を実行し、そこで “Y” を選択する必要があります [管理者としてPowershellを実行する必要がある場合があります] 。
+`./.venv/Scripts/activate` (`.\.venv\Scripts\activate`は管理者モードのcmdで機能するはずです）（これはWindowsでは機能しない可能性があります。この場合、最初に “Set-ExecutionPolicy RemoteSigned” を実行し、そこで “Y” を選択する必要があります [管理者としてPowershellを実行する必要がある場合があります] 。スクリプトを実行した後、 “Set-ExecutionPolicy Restricted” を使用して実行ポリシーを元に戻し、 “Y” を押します)
+
+`pip install -r requirements.txt`
+- `config.yml.default`を` config.yml`にコピーします。
+- 将棋を再生したいので、 `.yml`ファイルを編集します。
+
+## Lishogi OAuth
+- [Lishogi.org](https://lishogi.org/signup) でボットのアカウントを作成します。
+- 注：以前に既存のアカウントでゲームをプレイしたことがある場合、それをボットアカウントとして使用することはできません。
+- アカウントが作成されてログインしたら、[ボットとして再生]を選択して [個人のOAuth2トークンを作成]（https://lishogi.org/account/oauth/token/create）、説明を追加します。
+例: `Xb0ddNrLabc0lGK2`
+- これを `.yml`に` token`フィールドとして保存します。
+- 注：Lishogiはこのトークンを再度表示しません。
+
 
