@@ -81,7 +81,7 @@ pip install -r requirements.txt
 - **注：**他のバリアントも追加できますが、[Lishogi.org](https://lishogi.org/) では、ボットは[Shogi](https://www.pychess.org/variant/shogi)のみを再生します 変種/将棋. ボットが上記のバリアントを持つ他のWebサイトで再生するように変更を加えることができ、さらに追加することができます。
 
 # 謝辞
-[リポジトリ]（https://github.com/ShailChoksi/lichess-bot）を作成してくれたLichessチームに感謝します。このリポジトリに簡単にアクセスして変更し、Lishogiをサポートする形式に変換することができます。
+[リポジトリ](https://github.com/ShailChoksi/lichess-bot) を作成してくれたLichessチームに感謝します。このリポジトリに簡単にアクセスして変更し、Lishogiをサポートする形式に変換することができます。
 
-Lichessチーム、特にLeelaChessZeroチームと協力してこのAPIを起動してくれたT. AlexanderLystadとThibaultDuplessisに感謝します。Niklas Fiekasと彼の[python-chess]（https://github.com/niklasf/python-chess）コードのおかげで、エンジン通信をシームレスに行うことができます。
+Lichessチーム、特にLeelaChessZeroチームと協力してこのAPIを起動してくれたT. AlexanderLystadとThibaultDuplessisに感謝します。Niklas Fiekasと彼の[python-chess](https://github.com/niklasf/python-chess)コードのおかげで、エンジン通信をシームレスに行うことができます。
 
