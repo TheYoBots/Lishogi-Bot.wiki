@@ -27,5 +27,10 @@ pip install -r requirements.txt
 - 次に、pipをアップグレードする必要がある場合があります。 PowerShellで  `python -m pip install --upgrade pip`を実行します。
 - リポジトリをlishogi-botディレクトリにダウンロードします。
 - PowerShellのディレクトリに移動します: `cd [folder's adress]` (様 "cd C:\shogi\lishogi-bot")
+- virtualenvをインストールします: `pip install virtualenv`。
+- virtualenvのセットアップ：
 
+`virtualenv .venv -p python` （これが失敗した場合は、おそらくPython3をPATHに追加する必要があります）
+
+`./.venv/Scripts/activate` (`.\.venv\Scripts\activate`は管理者モードのcmdで機能するはずです）（これはWindowsでは機能しない可能性があります。この場合、最初に “Set-ExecutionPolicy RemoteSigned” を実行し、そこで “Y” を選択する必要があります [管理者としてPowershellを実行する必要がある場合があります] 。
 
