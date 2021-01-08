@@ -1,5 +1,26 @@
 # Welcome to the Lishogi Bot wiki!
 
+A bridge between [Lichess API](https://lichess.org/api#tag/Chess-Bot) and Lishogi Bots.
+
+## How to Install
+
+### Mac/Linux:
+- **NOTE:** Only Python 3 is supported!
+- Download the repo into lishogi-bot directory.
+- Navigate to the directory in cmd/Terminal: `cd lishogi-bot`.
+- Install virtualenv: `pip install virtualenv`.
+- Setup virtualenv:
+
+`virtualenv .venv -p python3` (if this fails you probably need to add Python3 to your PATH)
+```
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+- Copy `config.yml.default` to `config.yml`.
+- Edit the `.yml` files to your liking, so that it plays shogi.
+
+### Windows:
+- **NOTE:** Only Python 3 is supported!
 - If you don't have Python, you may download it here: (https://www.python.org/downloads/). When installing it, enable "add Python to PATH", then go to custom installation (this may be not necessary, but on some computers it won't work otherwise) and enable all options (especially "install for all users"), except the last . It's better to install Python in a path without spaces, like "C:\Python\".
 - To type commands it's better to use PowerShell. Go to Start menu and type "PowerShell" (you may use cmd too, but sometimes it may not work).
 - Then you may need to upgrade pip. Execute `python -m pip install --upgrade pip` in PowerShell.
