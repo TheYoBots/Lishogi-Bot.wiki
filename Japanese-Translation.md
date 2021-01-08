@@ -54,3 +54,34 @@ pip install -r requirements.txt
 ## Lishogiをボットアカウントにアップグレード
 - **警告**これは元に戻せません。 [ボットアカウントへのアップグレード](https://lichess.org/api#operation/botAccountUpgrade) についてもっと読む
 - 実行 `python lichess-bot.py -u`
+
+## ボットアカウントにアップグレードした後にPythonを終了するには
+- ` Ctrl + C `を押します
+- 終了するまでに時間がかかる場合があります。
+
+# サポートされているチェスの変則チェス
+- [標準チェス](https://www.pychess.org/variant/chess)
+- [クレージーハウス](https://lichess.org/variant/crazyhouse)
+- [Chess960](https://lichess.org/variant/chess960)
+- [キングオブザヒル](https://lichess.org/variant/kingOfTheHill)
+- [スリーチェック](https://lichess.org/variant/threeCheck)
+- [AntiChess](https://lichess.org/variant/antichess)
+- [アトミック](https://lichess.org/variant/atomic)
+- [大群](https://lichess.org/variant/horde)
+- [レーシングキング](https://lichess.org/variant/racingKings)
+- [将棋](https://www.pychess.org/variant/shogi)
+- [シャンチー](https://www.pychess.org/variant/xiangqi)
+- [マークルック](https://www.pychess.org/variant/makruk)
+- [シットゥイン](https://www.pychess.org/variant/sittuyin)
+- [配置](https://www.pychess.org/variant/placement)
+- [カパブランカ](https://www.pychess.org/variant/capablanca)
+- [キャパハウス](https://www.pychess.org/variant/capahouse)
+- [Sハウス](https://www.pychess.org/variant/shouse)
+- [セイラワン](https://www.pychess.org/variant/seirawan)
+- **注：**他のバリアントも追加できますが、[Lishogi.org](https://lishogi.org/) では、ボットは[Shogi](https://www.pychess.org/variant/shogi)のみを再生します 変種/将棋. ボットが上記のバリアントを持つ他のWebサイトで再生するように変更を加えることができ、さらに追加することができます。
+
+# 謝辞
+[リポジトリ]（https://github.com/ShailChoksi/lichess-bot）を作成してくれたLichessチームに感謝します。このリポジトリに簡単にアクセスして変更し、Lishogiをサポートする形式に変換することができます。
+
+Lichessチーム、特にLeelaChessZeroチームと協力してこのAPIを起動してくれたT. AlexanderLystadとThibaultDuplessisに感謝します。Niklas Fiekasと彼の[python-chess]（https://github.com/niklasf/python-chess）コードのおかげで、エンジン通信をシームレスに行うことができます。
+
