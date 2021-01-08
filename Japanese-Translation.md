@@ -41,7 +41,7 @@ pip install -r requirements.txt
 ## Lishogi OAuth
 - [Lishogi.org](https://lishogi.org/signup) でボットのアカウントを作成します。
 - 注：以前に既存のアカウントでゲームをプレイしたことがある場合、それをボットアカウントとして使用することはできません。
-- アカウントが作成されてログインしたら、[ボットとして再生]を選択して [個人のOAuth2トークンを作成]（https://lishogi.org/account/oauth/token/create）、説明を追加します。
+- アカウントが作成されてログインしたら、[ボットとして再生]を選択して [個人のOAuth2トークンを作成](https://lishogi.org/account/oauth/token/create)、説明を追加します。
 例: `Xb0ddNrLabc0lGK2`
 - これを `.yml`に` token`フィールドとして保存します。
 - 注：Lishogiはこのトークンを再度表示しません。
