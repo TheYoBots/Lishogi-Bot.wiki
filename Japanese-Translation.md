@@ -1,5 +1,12 @@
 # Lishogi Bot
+
+[![Lishogiボット](https://img.shields.io/badge/YoBot_v2-%40Lishogiボット-blue.svg)](https://lishogi.org/@/YoBot_v2)
+[![ボットを再生する](https://img.shields.io/badge/ボットを再生する-%40Lishogi-blue.svg)](https://lishogi.org/?user=YoBot_v2#friend)
+[![Lishogiチーム](https://img.shields.io/badge/Lishogiチーム-%40Team-blue.svg)](https://lishogi.org/team/yobot_v2-shogi)
+
 [Lichess API](https://lichess.org/api#tag/Chess-Bot) とLishogiボットの間の架け橋。
+
+このリポジトリを使用して実行されている現在のlishogiボットは[YoBot_v2](https://lishogi.org/@/YoBot_v2)であり、チームは[YoBot_v2 Shogi](https://lishogi.org/team/yobot_v2-shogi)です。
 
 ## インストールする方法
 
