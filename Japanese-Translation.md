@@ -60,7 +60,8 @@ pip install -r requirements.txt
 
 ## Lishogiをボットアカウントにアップグレード
 - **警告**これは元に戻せません。 [ボットアカウントへのアップグレード](https://lichess.org/api#operation/botAccountUpgrade) についてもっと読む
-- 実行 `python lichess-bot.py -u`
+- 実行 `python lishogi-bot.py -u`
+- より詳細なログを実行するには `python lishogi-bot.py -v`
 
 ## ボットアカウントにアップグレードした後にPythonを終了するには
 - ` Ctrl + C `を押します
