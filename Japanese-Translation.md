@@ -1,5 +1,6 @@
 # Lishogi Bot
 
+[![Build Status](https://github.com/TheYoBots/Lishogi-Bot/workflows/Python%20application/badge.svg)](https://github.com/TheYoBots/Lishogi-Bot/actions)
 [![Lishogiボット](https://img.shields.io/badge/YoBot_v2-%40Lishogiボット-blue.svg)](https://lishogi.org/@/YoBot_v2)
 [![ボットを再生する](https://img.shields.io/badge/ボットを再生する-%40Lishogi-blue.svg)](https://lishogi.org/?user=YoBot_v2#friend)
 [![Lishogiチーム](https://img.shields.io/badge/Lishogiチーム-%40Team-blue.svg)](https://lishogi.org/team/yobot_v2-shogi)
@@ -23,8 +24,7 @@
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
-- `config.yml.default`を` config.yml`にコピーします。
-- 将棋を再生したいので、 `.yml`ファイルを編集します。
+- 将棋を再生したいので、 `config.yml`ファイルを編集します。
 
 ### Windows:
 - **注：** Python 3のみがサポートされています！
@@ -42,8 +42,7 @@ pip install -r requirements.txt
 `./.venv/Scripts/activate` (`.\.venv\Scripts\activate`は管理者モードのcmdで機能するはずです）（これはWindowsでは機能しない可能性があります。この場合、最初に “Set-ExecutionPolicy RemoteSigned” を実行し、そこで “Y” を選択する必要があります [管理者としてPowershellを実行する必要がある場合があります] 。スクリプトを実行した後、 “Set-ExecutionPolicy Restricted” を使用して実行ポリシーを元に戻し、 “Y” を押します)
 
 `pip install -r requirements.txt`
-- `config.yml.default`を` config.yml`にコピーします。
-- 将棋を再生したいので、 `.yml`ファイルを編集します。
+- 将棋を再生したいので、 `config.yml`ファイルを編集します。
 
 ## Lishogi OAuth
 - [Lishogi.org](https://lishogi.org/signup) でボットのアカウントを作成します。
@@ -62,31 +61,6 @@ pip install -r requirements.txt
 - **警告**これは元に戻せません。 [ボットアカウントへのアップグレード](https://lichess.org/api#operation/botAccountUpgrade) についてもっと読む
 - 実行 `python lishogi-bot.py -u`
 - より詳細なログを実行するには `python lishogi-bot.py -v`
-
-## ボットアカウントにアップグレードした後にPythonを終了するには
-- ` Ctrl + C `を押します
-- 終了するまでに時間がかかる場合があります。
-
-# サポートされているチェスの変則チェス
-- [標準チェス](https://www.pychess.org/variant/chess)
-- [クレージーハウス](https://lichess.org/variant/crazyhouse)
-- [Chess960](https://lichess.org/variant/chess960)
-- [キングオブザヒル](https://lichess.org/variant/kingOfTheHill)
-- [スリーチェック](https://lichess.org/variant/threeCheck)
-- [AntiChess](https://lichess.org/variant/antichess)
-- [アトミック](https://lichess.org/variant/atomic)
-- [大群](https://lichess.org/variant/horde)
-- [レーシングキング](https://lichess.org/variant/racingKings)
-- [将棋](https://www.pychess.org/variant/shogi)
-- [シャンチー](https://www.pychess.org/variant/xiangqi)
-- [マークルック](https://www.pychess.org/variant/makruk)
-- [シットゥイン](https://www.pychess.org/variant/sittuyin)
-- [配置](https://www.pychess.org/variant/placement)
-- [カパブランカ](https://www.pychess.org/variant/capablanca)
-- [キャパハウス](https://www.pychess.org/variant/capahouse)
-- [Sハウス](https://www.pychess.org/variant/shouse)
-- [セイラワン](https://www.pychess.org/variant/seirawan)
-- **注：**他のバリアントも追加できますが、[Lishogi.org](https://lishogi.org/) では、ボットは[Shogi](https://www.pychess.org/variant/shogi)のみを再生します 変種/将棋. ボットが上記のバリアントを持つ他のWebサイトで再生するように変更を加えることができ、さらに追加することができます。
 
 # 謝辞
 [リポジトリ](https://github.com/ShailChoksi/lichess-bot) を作成してくれたLichessチームに感謝します。このリポジトリに簡単にアクセスして変更し、Lishogiをサポートする形式に変換することができます。
