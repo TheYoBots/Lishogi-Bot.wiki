@@ -63,7 +63,4 @@ pip install -r requirements.txt
 - より詳細なログを実行するには `python lishogi-bot.py -v`
 
 # 謝辞
-[リポジトリ](https://github.com/ShailChoksi/lichess-bot) を作成してくれたLichessチームに感謝します。このリポジトリに簡単にアクセスして変更し、Lishogiをサポートする形式に変換することができます。
-
-Lichessチーム、特にLeelaChessZeroチームと協力してこのAPIを起動してくれたT. AlexanderLystadとThibaultDuplessisに感謝します。Niklas Fiekasと彼の[python-chess](https://github.com/niklasf/python-chess)コードのおかげで、エンジン通信をシームレスに行うことができます。
-
+Lishogiをサポートするフォーマットへの変換を支援するために簡単にアクセスおよび変更できる [リポジトリ](https://github.com/ShailChoksi/lichess-bot) を作成し、lishogiが使用する [API](https://lichess.org/api) を実行してくれたLichessチームに感謝します。 [Tasuku SUENAGA a.k.a.gunyarakun](https://github.com/gunyarakun) と彼の [python-shogi](https://github.com/gunyarakun) コードのおかげで、エンジン通信をシームレスに行うことができます。そして最後に、[WandererXII](https://github.com/WandererXII) のすべての努力と [ヘルプ](https://github.com/WandererXII/lishogi-bot) に感謝します
