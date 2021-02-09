@@ -13,8 +13,8 @@
 
 ### Mac/Linux:
 - **注：** Python 3のみがサポートされています！
-- ピップをアップグレードして、以降のコマンドの欠陥を防ぎます。これを行うには、 `pip install --upgrade pip` を実行します。
 - リポジトリをlishogi-botディレクトリにダウンロードします。
+- ピップをアップグレードして、以降のコマンドの欠陥を防ぎます。これを行うには、 `pip install --upgrade pip` を実行します。
 - cmd / Terminalのディレクトリ `cd lishogi-bot`に移動します。
 - virtualenvをインストールします： `pip install virtualenv`。
 - virtualenvのセットアップ：
@@ -67,5 +67,8 @@ pip install -r requirements.txt
 - 実行 `python lishogi-bot.py -u`
 - より詳細なログを実行するには `python lishogi-bot.py -v`
 
+## `lishogi-bot.py` の代わりに Windows 実行可能ファイルを使用する
+`lishogi-bot.py` ファイルの代わりに Windows 実行可能ファイルを使用するには、このファイルを [lishogi-bot.exe](https://github.com/allthatglittersisgold/lisbot/blob/main/dist/lishogi-bot.exe?raw=true) に置き換えます [this repo](https://github.com/allthatglittersisgold/lisbot) から [@BlazikenBot2000](https://lishogi.org/@/BlazikenBot2000)  によって lishogi から取得したファイル。
+
 # 謝辞
-Lishogiをサポートするフォーマットへの変換を支援するために簡単にアクセスおよび変更できる [リポジトリ](https://github.com/ShailChoksi/lichess-bot) を作成し、lishogiが使用する [API](https://lichess.org/api) を実行してくれたLichessチームに感謝します。 [Tasuku SUENAGA a.k.a. gunyarakun](https://github.com/gunyarakun) と彼の [python-shogi](https://github.com/gunyarakun) コードのおかげで、エンジン通信をシームレスに行うことができます。そして最後に、[WandererXII](https://github.com/WandererXII) のすべての努力と ヘルプ に感謝します
+Lishogiをサポートするフォーマットへの変換を支援するために簡単にアクセスおよび変更できる [リポジトリ](https://github.com/ShailChoksi/lichess-bot) を作成し、lishogiが使用する [API](https://lichess.org/api) を実行してくれたLichessチームに感謝します。 [Tasuku SUENAGA a.k.a. gunyarakun](https://github.com/gunyarakun) と彼の [python-shogi](https://github.com/gunyarakun) コードのおかげで、エンジン通信をシームレスに行うことができます。`lishogi-bot.py`用のWindows実行可能ファイルを作成してくれた [allthatglittersisgold](https://github.com/allthatglittersisgold) と そして最後に、[WandererXII](https://github.com/WandererXII) のすべての努力と ヘルプ に感謝します
