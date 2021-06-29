@@ -1,74 +1,84 @@
 # Lishogi Bot
 
-[![Build Status](https://github.com/TheYoBots/Lishogi-Bot/workflows/Python%20application/badge.svg)](https://github.com/TheYoBots/Lishogi-Bot/actions)
-[![Lishogiボット](https://img.shields.io/badge/YoBot_v2-%40Lishogiボット-blue.svg)](https://lishogi.org/@/YoBot_v2)
-[![ボットを再生する](https://img.shields.io/badge/ボットを再生する-%40Lishogi-blue.svg)](https://lishogi.org/?user=YoBot_v2#friend)
-[![Lishogiチーム](https://img.shields.io/badge/Lishogiチーム-%40Team-blue.svg)](https://lishogi.org/team/yobot_v2-shogi)
+[![Lishogi Bot Build](https://github.com/TheYoBots/Lishogi-Bot/actions/workflows/lishogi-bot-build.yml/badge.svg)](https://github.com/TheYoBots/Lishogi-Bot/actions/workflows/lishogi-bot-build.yml)
+[![Python Build](https://github.com/TheYoBots/Lishogi-Bot/actions/workflows/python-build.yml/badge.svg)](https://github.com/TheYoBots/Lishogi-Bot/actions/workflows/python-build.yml)
+[![Lishogi Bots](https://img.shields.io/badge/Lishogi_Bots-%40Bot-blue.svg)](https://lishogi.org/player/bots)
 
-[Lichess API](https://lichess.org/api#tag/Chess-Bot) とLishogiボットの間の架け橋。
-
-このリポジトリを使用して実行されている現在のlishogiボットは[YoBot_v2](https://lishogi.org/@/YoBot_v2)であり、チームは[YoBot_v2 Shogi](https://lishogi.org/team/yobot_v2-shogi)です。
+[Lichess API](https://lichess.org/api#tag/Chess-Bot) とLishogiUSIボットの間の架け橋。
 
 ## インストールする方法
 
 ### Mac/Linux:
-- **注：** Python 3のみがサポートされています！
-- リポジトリをlishogi-botディレクトリにダウンロードします。
+- **注：Python3.7以降のみがサポートされています!**
+- リポジトリをLishogi-Botディレクトリにダウンロードします。
 - ピップをアップグレードして、以降のコマンドの欠陥を防ぎます。これを行うには、 `pip install --upgrade pip` を実行します。
-- cmd / Terminalのディレクトリ `cd lishogi-bot`に移動します。
-- virtualenvをインストールします： `pip install virtualenv`。
-- virtualenvのセットアップ：
-
-`virtualenv .venv -p python3` （これが失敗した場合は、おそらくPython3をPATHに追加する必要があります）
-
+- cmd/Terminal：のディレクトリに移動します: `cd Lishogi-Bot`。
+- pipをインストールします: `apt install python3-pip`。
+- virtualenvをインストールします: `pip install virtualenv`。
+- virtualenvをセットアップします: `apt install python3-venv`。
+```python
+python3 -m venv venv  # これが失敗した場合は、おそらくPython3をPATHに追加する必要があります。
+virtualenv .venv -p python3  # これが失敗した場合＃おそらくあなたのPATHにのpython3を追加する必要があります。
+source ./venv/bin/activate
+python3 -m pip install -r requirements.txt
 ```
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-- を変更して、`config.yml` ファイルを好みに合わせて編集します サポートされている [バリアント](https://github.com/TheYoBots/Lishogi-Bot/blob/c746023ce8bc95ab7c0f3810921675a8b96610e8/config.yml#L33) 、[タイミング](https://github.com/TheYoBots/Lishogi-Bot/blob/c746023ce8bc95ab7c0f3810921675a8b96610e8/config.yml#L36) 、[チャレンジモード](https://github.com/TheYoBots/Lishogi-Bot/blob/c746023ce8bc95ab7c0f3810921675a8b96610e8/config.yml#L43) および [今後の課題](https://github.com/TheYoBots/Lishogi-Bot/blob/c746023ce8bc95ab7c0f3810921675a8b96610e8/config.yml#L26).
+- にコピー`config.yml.default`し`config.yml`ます。
+- `config.yml`サポートされている[バリアント](https://github.com/TheYoBots/Lishogi-Bot/blob/master/config.yml.default#L43-L45)、[タイミング](https://github.com/TheYoBots/Lishogi-Bot/blob/master/config.yml.default#L46-L52)、[チャレンジモード](https://github.com/TheYoBots/Lishogi-Bot/blob/master/config.yml.default#L53-L55)、[着信チャレンジを変更して](https://github.com/TheYoBots/Lishogi-Bot/blob/master/config.yml.default#L32-L42)、ファイルを好みに合わせて編集し、将棋を思いどおりに再生できるようにします。
 
 ### Windows:
-- **注：** Python 3のみがサポートされています！
-- Pythonをお持ちでない場合は、こちらからダウンロードできます: (https://www.python.org/downloads/). インストールするときは、"add Python to PATH" を有効にしてから、カスタムインストールに移動します （これは必要ないかもしれませんが、一部のコンピューターでは他の方法では機能しません）そして最後を除くすべてのオプション（特に「すべてのユーザーにインストール」）を有効にします。 "C:\Python\" のように、スペースのないパスにPythonをインストールすることをお勧めします。
-- コマンドを入力するには、PowerShellを使用することをお勧めします。
-- スタートメニューに移動し、"PowerShell" と入力します（cmdを使用することもできますが、機能しない場合があります）。
-- 次に、pipをアップグレードする必要がある場合があります。 PowerShellで  `python -m pip install --upgrade pip`を実行します。
+- **注：Python3.7以降のみがサポートされています!**
+- Pythonをお持ちでない場合は、こちらからダウンロードでき[ます](https://www-python-org.translate.goog/downloads/?_x_tr_sl=en&_x_tr_tl=ja&_x_tr_hl=en-GB&_x_tr_pto=ajax,se,elem,sc)。インストールするときは、を有効`add Python to PATH`にしてから、カスタムインストールに移動し（これは必要ない場合がありますが、一部のコンピューターでは機能しません`install for all users`）、最後のを除くすべてのオプション（特に）を有効にします。のように、スペースのないパスにPythonをインストールすることをお勧めします`C:\Python\`。
+- コマンドを入力するには、PowerShellを使用することをお勧めします。[スタート]メニューに移動して、と入力し`PowerShell`ます。
+- 次に、pipをアップグレードする必要がある場合があります。`python -m pip install --upgrade pip` PowerShellで実行します。
 - リポジトリをlishogi-botディレクトリにダウンロードします。
-- PowerShellのディレクトリに移動します: `cd [folder's adress]` (様 "cd C:\shogi\lishogi-bot")
+- PowerShellのディレクトリに移動します:(の`cd [folder's adress]`ようにcd `C:\shogi\lishogi-bot`）。
 - virtualenvをインストールします: `pip install virtualenv`。
-- virtualenvのセットアップ：
-
-`virtualenv .venv -p python` （これが失敗した場合は、おそらくPython3をPATHに追加する必要があります）
-
-`./.venv/Scripts/activate` (`.\.venv\Scripts\activate`は管理者モードのcmdで機能するはずです）（これはWindowsでは機能しない可能性があります。この場合、最初に “Set-ExecutionPolicy RemoteSigned” を実行し、そこで “Y” を選択する必要があります [管理者としてPowershellを実行する必要がある場合があります] 。スクリプトを実行した後、 “Set-ExecutionPolicy Restricted” を使用して実行ポリシーを元に戻し、 “Y” を押します)
-
-`pip install -r requirements.txt`
-
-- を変更して、`config.yml` ファイルを好みに合わせて編集します サポートされている [バリアント](https://github.com/TheYoBots/Lishogi-Bot/blob/c746023ce8bc95ab7c0f3810921675a8b96610e8/config.yml#L33) 、[タイミング](https://github.com/TheYoBots/Lishogi-Bot/blob/c746023ce8bc95ab7c0f3810921675a8b96610e8/config.yml#L36) 、[チャレンジモード](https://github.com/TheYoBots/Lishogi-Bot/blob/c746023ce8bc95ab7c0f3810921675a8b96610e8/config.yml#L43) および [今後の課題](https://github.com/TheYoBots/Lishogi-Bot/blob/c746023ce8bc95ab7c0f3810921675a8b96610e8/config.yml#L26).
-
+- virtualenvのセットアップ:
+```python
+python -m venv .venv  # ＃これが失敗した場合は、おそらくPATHにPythonを追加する必要があります。
+./.venv/Scripts/Activate.ps1  # .\.venv\Scripts\activate.bat は管理者モードのcmdで動作するはずです。これはWindowsでは機能しない可能性があります。この場合、最初に「Set-ExecutionPolicy RemoteSigned」を実行し、そこで「Y」を選択する必要があります（管理者としてPowershellを実行する必要がある場合があります）。スクリプトを実行した後、「Set-ExecutionPolicy Restricted」を使用して実行ポリシーを元に戻し、「Y」を押します。
+pip install -r requirements.txt
+```
+- にコピー`config.yml.default`し`config.yml`ます。
+- `config.yml`サポートされている[バリアント](https://github.com/TheYoBots/Lishogi-Bot/blob/master/config.yml.default#L43-L45)、[タイミング](https://github.com/TheYoBots/Lishogi-Bot/blob/master/config.yml.default#L46-L52)、[チャレンジモード](https://github.com/TheYoBots/Lishogi-Bot/blob/master/config.yml.default#L53-L55)、[着信チャレンジを変更して](https://github.com/TheYoBots/Lishogi-Bot/blob/master/config.yml.default#L32-L42)、ファイルを好みに合わせて編集し、将棋を思いどおりに再生できるようにします。
 
 ## Lishogi OAuth
-- [Lishogi.org](https://lishogi.org/signup) でボットのアカウントを作成します。
-- **注:** 以前に既存のアカウントでゲームをプレイしたことがある場合、それをボットアカウントとして使用することはできません。
-- アカウントが作成されてログインしたら、[ボットとして再生]を選択して [個人のOAuth2トークンを作成](https://lishogi.org/account/oauth/token/create)、説明を追加します。
-例: `xxxxxxxxxxxxxxxx`
-- これを `.yml`に` token`フィールドとして保存します。
-- 注：Lishogiはこのトークンを再度表示しません。
-- **注:** Lishogiにはこのトークンが表示されないため、保存するか、どこかに保存してください。
+- [Lishogi.org](https://lishogi.org/signup)でボットのアカウントを作成します。
+- **注：以前に既存のアカウントでゲームをプレイしたことがある場合は、それをボットアカウントとして使用することはできません。**
+- アカウントが作成されてログインしたら、[「ボットAPIでゲームをプレイする」（「play：bot」スコープ）、「着信チャレンジを読み取る」（「チャレンジ：読み取り」スコープ）を使用して個人のOAuth2トークンを作成します。 「チャレンジの作成、承認、拒否」（「チャレンジ：書き込み」スコープ）](https://lishogi.org/account/oauth/token/create?scopes%5B%5D=bot:play&scopes%5B%5D=challenge:read&scopes%5B%5D=challenge:write&description=Lishogi+Bot+Token)が選択され、説明が追加されました。
+- `token`例えば、`xxxxxxxxxxxxxxxx`表示されます。これをフィールド`config.yml`として`token`保存します。
+- **注：このトークンはLishogiに表示されないため、保存するか、どこかに保存してください。**
 
 ## セットアップエンジン
-- エンジンを `engine.dir`ディレクトリに配置します
-- `config.yml`ファイルで、` engine.name`フィールドとしてバイナリ名を入力します。
+- エンジンを`engine.dir`ディレクトリに配置します。
+- あなたには`config.yml`ファイルとしてバイナリ名を入力`engine.name`フィールド。
 - このプロセスを使用して、任意のエンジンをボットに追加できます。
-- 現在、Fairy Stockfish 11.2がデフォルトで追加されています。変更する場合は、このプロセスに従ってください。それ以外の場合は、この部分は必要ありません。
+- **注：追加するエンジンはUSIプロトコルで実行されている必要があり、そうすればそれだけが機能します**
 
 ## Lishogiをボットアカウントにアップグレード
-- **警告**これは元に戻せません。 [ボットアカウントへのアップグレード](https://lichess.org/api#operation/botAccountUpgrade) についてもっと読む
+- ** 警告：これは元に戻せません。[ボットアカウントへのアップグレード](https://lichess.org/api#operation/botAccountUpgrade)の詳細をご覧ください。**
 - 実行 `python lishogi-bot.py -u`
-- より詳細なログを実行するには `python lishogi-bot.py -v`
+- より多くのverbroseログを実行するには `python lishogi-bot.py -v`
 
-## `lishogi-bot.py` の代わりに Windows 実行可能ファイルを使用する
-`lishogi-bot.py` ファイルの代わりに Windows 実行可能ファイルを使用するには、このファイルを [lishogi-bot.exe](https://github.com/allthatglittersisgold/lisbot/blob/main/dist/lishogi-bot.exe?raw=true) に置き換えます [this repo](https://github.com/allthatglittersisgold/lisbot) から [@BlazikenBot2000](https://lishogi.org/@/BlazikenBot2000)  によって lishogi から取得したファイル。
+## ヒントとコツ
+- `--config`引数を使用して別の構成ファイルを指定できます。
+- systemdサービス定義の例を次に示します。
+```python
+[Unit]
+Description=Lishogi-Bot
+After=network-online.target
+Wants=network-online.target
 
+[Service]
+Environment="PYTHONUNBUFFERED=1"
+ExecStart=/usr/bin/python3/home/User/Lishogi-Bot/Lishogi-Bot.py
+WorkingDirectory=/home/User/lishogi-bot/
+User=UserName
+Group=GroupName
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
 # 謝辞
-Lishogiをサポートするフォーマットへの変換を支援するために簡単にアクセスおよび変更できる [リポジトリ](https://github.com/ShailChoksi/lichess-bot) を作成し、lishogiが使用する [API](https://lichess.org/api) を実行してくれたLichessチームに感謝します。 [Tasuku SUENAGA a.k.a. gunyarakun](https://github.com/gunyarakun) と彼の [python-shogi](https://github.com/gunyarakun) コードのおかげで、エンジン通信をシームレスに行うことができます。`lishogi-bot.py`用のWindows実行可能ファイルを作成してくれた [allthatglittersisgold](https://github.com/allthatglittersisgold) と そして最後に、[WandererXII](https://github.com/WandererXII) のすべての努力と ヘルプ に感謝します
+Lishogiをサポートする形式への変換を支援するために簡単にアクセスおよび変更できる[リポジトリ](https://github.com/ShailChoksi/lichess-bot)を作成し、lishogiが使用する[API](https://lichess.org/api)を実行してくれたLichessチームに感謝します。[SUENAGA Tasuku別名gunyarakun](https://github.com/gunyarakun)と、エンジン通信をシームレスに行える彼の[python-shogi](https://github.com/gunyarakun/python-shogi)コードに感謝します。[WandererXII](https://github.com/WandererXII)のすべての努力と支援に感謝します。
